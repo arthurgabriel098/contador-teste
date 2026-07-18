@@ -32,15 +32,17 @@ button {
 <h1>MEU PRIMEIRO CONTADOR</h1>
 <P>teste</P>
 
+<button id=contador onclick="mais(this)">0</button>
+<button onclick="zerar()">Zerar</button>
 
-    <button onclick="mais(this)">0</button>
 <script>
 function mais(btn)  {
     let numero = btn.innerText;
     numero++;
     btn.innerText = numero;
+}function zerar() {
+    document.getElementById("contador").innerText = "0";
 }
-
 </script>
 
 
